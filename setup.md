@@ -3,3 +3,4 @@
 * install Flask using : *pip install flask*
 * configure *config.ini* file
 * setup host IP or Domain in the end of app.py file
+* run app.py
