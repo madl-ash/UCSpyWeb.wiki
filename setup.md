@@ -1,0 +1,5 @@
+* Install python3+ (python 3.4.3 is recommended.you can access download page using [this link](https://www.python.org/download/releases/3.4.3/))
+* install official mysql connector for python from [this link](http://dev.mysql.com/downloads/) or [this link for windows](http://dev.mysql.com/downloads/connector/python/)
+* configure `config.ini` file
+* setup host IP or Domain in the end of app.py file,
+* run setup.py
